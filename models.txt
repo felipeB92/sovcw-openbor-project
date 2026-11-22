@@ -24,6 +24,18 @@ noaircancel 2
 # Players
 know	T00	data/chars/Players/T00.txt
 
+load	Adam		data/chars/Players/Adam/Adam.txt
+know	AdamP01		data/chars/Players/Adam/AdamP01.txt
+know	AdamP02		data/chars/Players/Adam/AdamP02.txt
+know	AdamP03		data/chars/Players/Adam/AdamP03.txt
+know	Adam_		data/chars/Players/Adam/Adam_.txt
+know	Adam__		data/chars/Players/Adam/Adam__.txt
+know	Adam_Knife	data/chars/Players/Adam/Adam_knife.txt
+know	AdamE_Knife	data/chars/Players/Adam/AdamE_knife.txt
+know	Adam_Pipe	data/chars/Players/Adam/Adam_Pipe.txt
+know	AdamE_Pipe	data/chars/Players/Adam/AdamE_Pipe.txt
+
+
 load	Terry		data/chars/Players/Terry/Terry.txt
 know	Terry_		data/chars/Players/Terry/Terry_.txt
 know	Terry__		data/chars/Players/Terry/Terry__.txt
@@ -90,33 +102,6 @@ know	Leonardo_Pipe 	data/chars/Players/leonardo/Leonardo_Pipe.txt
 know	Leonardo_ 	data/chars/Players/leonardo/Leonardo_.txt
 know	Leonardo__ 	data/chars/Players/leonardo/Leonardo__.txt
 
-load	Adam		data/chars/Players/Adam/Adam.txt
-know	AdamP01		data/chars/Players/Adam/AdamP01.txt
-know	AdamP02		data/chars/Players/Adam/AdamP02.txt
-know	AdamP03		data/chars/Players/Adam/AdamP03.txt
-know	Adam_		data/chars/Players/Adam/Adam_.txt
-know	Adam__		data/chars/Players/Adam/Adam__.txt
-know	Adam_Knife	data/chars/Players/Adam/Adam_knife.txt
-know	AdamE_Knife	data/chars/Players/Adam/AdamE_knife.txt
-know	Adam_Pipe	data/chars/Players/Adam/Adam_Pipe.txt
-know	AdamE_Pipe	data/chars/Players/Adam/AdamE_Pipe.txt
-
-load	Blaze		data/chars/Players/Blaze/Blaze.txt
-know	Blaze_		data/chars/Players/Blaze/Blaze_.txt
-know	BlazeP01		data/chars/Players/Blaze/BlazeP01.txt
-know	BlazeP02		data/chars/Players/Blaze/BlazeP02.txt
-know	BlazeP03		data/chars/Players/Blaze/BlazeP03.txt
-know	BlazeP04		data/chars/Players/Blaze/BlazeP04.txt
-know	Blaze_pipe		data/chars/Players/Blaze/Blaze_Pipe.txt
-know	Blaze_Knife		data/chars/Players/Blaze/Blaze_Knife.txt
-
-load	AXeL 		data/chars/Players/AXeL/AXeL.txt
-know	AXeL_   	data/chars/Players/AXeL/AXeL_.txt
-know	AXeLP01 	data/chars/Players/AXeL/AXeLP01.txt
-know	AXeLP02 	data/chars/Players/AXeL/AXeLP02.txt
-know	AXeLP03 	data/chars/Players/AXeL/AXeLP03.txt
-know	AXeL_Pipe 	data/chars/Players/AXeL/AXeL_Pipe.txt
-know	AXeL_Knife 	data/chars/Players/AXeL/AXeL_Knife.txt
 
 load	Blood 		data/chars/Players/Blood/Blood.txt
 know	Blood_ 		data/chars/Players/Blood/Blood_.txt
@@ -222,6 +207,55 @@ know	Ginzo_Knife  data/chars/Players/Ginzo/Ginzo_Knife.txt
 know	Ginzo_  data/chars/Players/Ginzo/Ginzo_.txt
 know	Ginzo__  data/chars/Players/Ginzo/Ginzo__.txt
 
+
+#Secret_Players
+
+load	_Shiva 		data/chars/Boss/Shiva/_shiva.txt
+know	_Shiva_ 	data/chars/Boss/Shiva/_shiva_.txt
+know	_Shiva__ 	data/chars/Boss/Shiva/_shiva__.txt
+know	_Shiva_Knife 	data/chars/Boss/Shiva/_Shiva_Knife.txt
+know	_Shiva_Pipe 	data/chars/Boss/Shiva/_Shiva_Pipe.txt
+load	_ShivaS 	data/chars/Boss/ShivaS/_shivaS.txt
+know	_ShivaS_Knife 	data/chars/Boss/ShivaS/_ShivaS_Knife.txt
+
+load	_Biggar		data/chars/Boss/Biggar/_Biggar.txt
+
+load	_Bongo		data/chars/Boss/Bongo/_Bongo.txt
+know	_BongoP01	data/chars/Boss/Bongo/_BongoP01.txt
+
+Load	_Joe            data/chars/Boss/Joe/_Joe.txt
+know	_JoeP01         data/chars/Boss/Joe/_JoeP01.txt
+know	_JoeP02         data/chars/Boss/Joe/_JoeP02.txt
+
+Load	_Abadede data/chars/Boss/Abadede/_Abadede.txt
+
+Load	_Kurt data/chars/Boss/Kurt/_Kurt.txt
+
+Load    _Harakiri    data/chars/Boss/HArakiri/_HaraKiri.txt
+know    _HarakiriP04 data/chars/Boss/HArakiri/_HaraKiriP04.txt
+
+Load    Morph   data/chars/Players/Morph/Morph.txt
+know    MorphP01   data/chars/Players/Morph/MorphP01.txt
+
+#Normal_player again
+
+load	AXeL 		data/chars/Players/AXeL/AXeL.txt
+know	AXeL_   	data/chars/Players/AXeL/AXeL_.txt
+know	AXeLP01 	data/chars/Players/AXeL/AXeLP01.txt
+know	AXeLP02 	data/chars/Players/AXeL/AXeLP02.txt
+know	AXeLP03 	data/chars/Players/AXeL/AXeLP03.txt
+know	AXeL_Pipe 	data/chars/Players/AXeL/AXeL_Pipe.txt
+know	AXeL_Knife 	data/chars/Players/AXeL/AXeL_Knife.txt
+
+load	Blaze		data/chars/Players/Blaze/Blaze.txt
+know	Blaze_		data/chars/Players/Blaze/Blaze_.txt
+know	BlazeP01		data/chars/Players/Blaze/BlazeP01.txt
+know	BlazeP02		data/chars/Players/Blaze/BlazeP02.txt
+know	BlazeP03		data/chars/Players/Blaze/BlazeP03.txt
+know	BlazeP04		data/chars/Players/Blaze/BlazeP04.txt
+know	Blaze_pipe		data/chars/Players/Blaze/Blaze_Pipe.txt
+know	Blaze_Knife		data/chars/Players/Blaze/Blaze_Knife.txt
+
 #Boss
 
 know	Biggar data/chars/Boss/Biggar/Biggar.txt
@@ -307,34 +341,7 @@ know	ShivaSP07 data/chars/Boss/ShivaS/ShivaSP07.txt
 know	ShivaSP08 data/chars/Boss/ShivaS/ShivaSP08.txt
 know	ShivaSP02_ data/chars/Boss/ShivaS/ShivaSP02_.txt
 
-#Secret_Players
 
-load	_Shiva 		data/chars/Boss/Shiva/_shiva.txt
-know	_Shiva_ 	data/chars/Boss/Shiva/_shiva_.txt
-know	_Shiva__ 	data/chars/Boss/Shiva/_shiva__.txt
-know	_Shiva_Knife 	data/chars/Boss/Shiva/_Shiva_Knife.txt
-know	_Shiva_Pipe 	data/chars/Boss/Shiva/_Shiva_Pipe.txt
-load	_ShivaS 	data/chars/Boss/ShivaS/_shivaS.txt
-know	_ShivaS_Knife 	data/chars/Boss/ShivaS/_ShivaS_Knife.txt
-
-load	_Biggar		data/chars/Boss/Biggar/_Biggar.txt
-
-load	_Bongo		data/chars/Boss/Bongo/_Bongo.txt
-know	_BongoP01	data/chars/Boss/Bongo/_BongoP01.txt
-
-Load	_Joe            data/chars/Boss/Joe/_Joe.txt
-know	_JoeP01         data/chars/Boss/Joe/_JoeP01.txt
-know	_JoeP02         data/chars/Boss/Joe/_JoeP02.txt
-
-Load	_Abadede data/chars/Boss/Abadede/_Abadede.txt
-
-Load	_Kurt data/chars/Boss/Kurt/_Kurt.txt
-
-Load    _Harakiri    data/chars/Boss/HArakiri/_HaraKiri.txt
-know    _HarakiriP04 data/chars/Boss/HArakiri/_HaraKiriP04.txt
-
-Load    Morph   data/chars/Players/Morph/Morph.txt
-know    MorphP01   data/chars/Players/Morph/MorphP01.txt
 
 #Inimigos
 
