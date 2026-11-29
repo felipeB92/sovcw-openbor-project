@@ -36,6 +36,60 @@ know	Adam_Pipe	data/chars/Players/Adam/Adam_Pipe.txt
 know	AdamE_Pipe	data/chars/Players/Adam/AdamE_Pipe.txt
 
 
+load	Blood 		data/chars/Players/Blood/Blood.txt
+know	Blood_ 		data/chars/Players/Blood/Blood_.txt
+know	Blood__ 	data/chars/Players/Blood/Blood__.txt
+know	BloodP01 	data/chars/Players/Blood/BloodP01.txt
+know	BloodP02	data/chars/Players/Blood/BloodP02.txt
+know	BloodP03 	data/chars/Players/Blood/BloodP03.txt
+know	BloodP04 	data/chars/Players/Blood/BloodP04.txt
+know	Blood_Pipe 	data/chars/Players/Blood/Blood_pipe.txt
+know	Blood_Knife 	data/chars/Players/Blood/Blood_Knife.txt
+
+
+load	Hawk 		data/chars/Players/Hawk/Hawk.txt
+know	Hawk_   	data/chars/Players/Hawk/Hawk_.txt
+know	Hawk_pipe 	data/chars/Players/Hawk/Hawk_pipe.txt
+know	Hawk_Knife 	data/chars/Players/Hawk/Hawk_Knife.txt
+know	HawkP01 	data/chars/Players/Hawk/HawkP01.txt
+know	HawkP02 	data/chars/Players/Hawk/HawkP02.txt
+know	HawkP03 	data/chars/Players/Hawk/HawkP03.txt
+
+load	Boomer 		data/chars/Players/Boomer/Boomer.txt
+know    BoomerP01 	data/chars/Players/Boomer/BoomerP01.txt
+know    BoomerP02 	data/chars/Players/Boomer/BoomerP02.txt
+know    BoomerP03 	data/chars/Players/Boomer/BoomerP03.txt
+know    BoomerP04 	data/chars/Players/Boomer/BoomerP04.txt
+know    Boomer_pipe 	data/chars/Players/Boomer/Boomer_pipe.txt
+know    Boomer_Knife 	data/chars/Players/Boomer/Boomer_Knife.txt
+know    Boomer_ 	data/chars/Players/Boomer/Boomer_.txt
+
+load	Commando  data/chars/Players/Commando/Commando.txt
+know	CommandoP01  data/chars/Players/Commando/CommandoP01.txt
+know	CommandoP02  data/chars/Players/Commando/CommandoP02.txt
+know	CommandoP03  data/chars/Players/Commando/CommandoP03.txt
+know	CommandoP04  data/chars/Players/Commando/CommandoP04.txt
+know	Commando_knife  data/chars/Players/Commando/Commando_knife.txt
+know	Commando_Pipe  data/chars/Players/Commando/Commando_Pipe.txt
+know	Commando_      data/chars/Players/Commando/Commando_.txt
+
+load	Baby  data/chars/Players/Baby/Baby.txt
+know	Babyp01  data/chars/Players/Baby/Babyp01.txt
+know	Babyp02  data/chars/Players/Baby/Babyp02.txt
+know	Babyp03  data/chars/Players/Baby/Babyp03.txt
+know	Baby_PIPE  data/chars/Players/Baby/Baby_PIPE.txt
+know	Baby_kNIFE  data/chars/Players/Baby/Baby_kNIFE.txt
+know	Baby_  data/chars/Players/Baby/Baby_.txt
+
+load	Ginzo  data/chars/Players/Ginzo/Ginzo.txt
+know	GinzoP01  data/chars/Players/Ginzo/GinzoP01.txt
+know	GinzoP02  data/chars/Players/Ginzo/GinzoP02.txt
+know	Ginzo_pipe  data/chars/Players/Ginzo/Ginzo_pipe.txt
+know	Ginzo_Knife  data/chars/Players/Ginzo/Ginzo_Knife.txt
+know	Ginzo_  data/chars/Players/Ginzo/Ginzo_.txt
+know	Ginzo__  data/chars/Players/Ginzo/Ginzo__.txt
+
+
 load	Terry		data/chars/Players/Terry/Terry.txt
 know	Terry_		data/chars/Players/Terry/Terry_.txt
 know	Terry__		data/chars/Players/Terry/Terry__.txt
@@ -103,32 +157,8 @@ know	Leonardo_ 	data/chars/Players/leonardo/Leonardo_.txt
 know	Leonardo__ 	data/chars/Players/leonardo/Leonardo__.txt
 
 
-load	Blood 		data/chars/Players/Blood/Blood.txt
-know	Blood_ 		data/chars/Players/Blood/Blood_.txt
-know	Blood__ 	data/chars/Players/Blood/Blood__.txt
-know	BloodP01 	data/chars/Players/Blood/BloodP01.txt
-know	BloodP02	data/chars/Players/Blood/BloodP02.txt
-know	BloodP03 	data/chars/Players/Blood/BloodP03.txt
-know	BloodP04 	data/chars/Players/Blood/BloodP04.txt
-know	Blood_Pipe 	data/chars/Players/Blood/Blood_pipe.txt
-know	Blood_Knife 	data/chars/Players/Blood/Blood_Knife.txt
 
-load	Boomer 		data/chars/Players/Boomer/Boomer.txt
-know    BoomerP01 	data/chars/Players/Boomer/BoomerP01.txt
-know    BoomerP02 	data/chars/Players/Boomer/BoomerP02.txt
-know    BoomerP03 	data/chars/Players/Boomer/BoomerP03.txt
-know    BoomerP04 	data/chars/Players/Boomer/BoomerP04.txt
-know    Boomer_pipe 	data/chars/Players/Boomer/Boomer_pipe.txt
-know    Boomer_Knife 	data/chars/Players/Boomer/Boomer_Knife.txt
-know    Boomer_ 	data/chars/Players/Boomer/Boomer_.txt
 
-load	Hawk 		data/chars/Players/Hawk/Hawk.txt
-know	Hawk_   	data/chars/Players/Hawk/Hawk_.txt
-know	Hawk_pipe 	data/chars/Players/Hawk/Hawk_pipe.txt
-know	Hawk_Knife 	data/chars/Players/Hawk/Hawk_Knife.txt
-know	HawkP01 	data/chars/Players/Hawk/HawkP01.txt
-know	HawkP02 	data/chars/Players/Hawk/HawkP02.txt
-know	HawkP03 	data/chars/Players/Hawk/HawkP03.txt
 
 load	Cody 		data/chars/Players/Cody/Cody.txt
 know	Cody_   	data/chars/Players/Cody/Cody_.txt
@@ -182,30 +212,7 @@ know	JAck__ data/chars/Players/JAck/Jack__.txt
 know	JAck_pipe  data/chars/Players/JAck/Jack_pipe.txt
 know	JAck_Knife data/chars/Players/JAck/Jack_Knife.txt
 
-load	Commando  data/chars/Players/Commando/Commando.txt
-know	CommandoP01  data/chars/Players/Commando/CommandoP01.txt
-know	CommandoP02  data/chars/Players/Commando/CommandoP02.txt
-know	CommandoP03  data/chars/Players/Commando/CommandoP03.txt
-know	CommandoP04  data/chars/Players/Commando/CommandoP04.txt
-know	Commando_knife  data/chars/Players/Commando/Commando_knife.txt
-know	Commando_Pipe  data/chars/Players/Commando/Commando_Pipe.txt
-know	Commando_      data/chars/Players/Commando/Commando_.txt
 
-load	Baby  data/chars/Players/Baby/Baby.txt
-know	Babyp01  data/chars/Players/Baby/Babyp01.txt
-know	Babyp02  data/chars/Players/Baby/Babyp02.txt
-know	Babyp03  data/chars/Players/Baby/Babyp03.txt
-know	Baby_PIPE  data/chars/Players/Baby/Baby_PIPE.txt
-know	Baby_kNIFE  data/chars/Players/Baby/Baby_kNIFE.txt
-know	Baby_  data/chars/Players/Baby/Baby_.txt
-
-load	Ginzo  data/chars/Players/Ginzo/Ginzo.txt
-know	GinzoP01  data/chars/Players/Ginzo/GinzoP01.txt
-know	GinzoP02  data/chars/Players/Ginzo/GinzoP02.txt
-know	Ginzo_pipe  data/chars/Players/Ginzo/Ginzo_pipe.txt
-know	Ginzo_Knife  data/chars/Players/Ginzo/Ginzo_Knife.txt
-know	Ginzo_  data/chars/Players/Ginzo/Ginzo_.txt
-know	Ginzo__  data/chars/Players/Ginzo/Ginzo__.txt
 
 
 #Secret_Players

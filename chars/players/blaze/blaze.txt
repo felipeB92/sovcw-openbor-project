@@ -41,30 +41,35 @@ remap data/chars/players/Blaze/idle00.gif data/chars/players/Blaze/MAp03.gif
 remap data/chars/players/Blaze/idle00.gif data/chars/players/Blaze/MAp04.gif
 
 anim	waiting
-	loop	1
+	loop	1 1 
 	offset	0 -200
-	delay	16
+	delay	8
 	frame   data/chars/players/Blaze/select101.gif
+	delay	16
+	frame   data/chars/players/Blaze/select102.gif
+	frame   data/chars/players/Blaze/select103.gif
+
+
 
 
 anim	Select
 	loop	0
-	offset	43 147
+	offset	0 -200
 	delay	3
 	frame   data/chars/players/Blaze/select100.gif
-	frame   data/chars/players/Blaze/select101.gif
+	frame   data/chars/players/Blaze/select102.gif
 	frame   data/chars/players/Blaze/select100.gif
-	frame   data/chars/players/Blaze/select101.gif
+	frame   data/chars/players/Blaze/select102.gif
 	frame   data/chars/players/Blaze/select100.gif
-	frame   data/chars/players/Blaze/select101.gif
+	frame   data/chars/players/Blaze/select102.gif
 	frame   data/chars/players/Blaze/select100.gif
-	frame   data/chars/players/Blaze/select101.gif
+	frame   data/chars/players/Blaze/select102.gif
 	frame   data/chars/players/Blaze/select100.gif
-	frame   data/chars/players/Blaze/select101.gif
+	frame   data/chars/players/Blaze/select102.gif
 	frame   data/chars/players/Blaze/select100.gif
-	frame   data/chars/players/Blaze/select101.gif
+	frame   data/chars/players/Blaze/select102.gif
 	frame   data/chars/players/Blaze/select100.gif
-	frame   data/chars/players/Blaze/select101.gif
+	frame   data/chars/players/Blaze/select102.gif
 
 anim PAin5
 	loop	0

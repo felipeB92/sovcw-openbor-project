@@ -44,28 +44,35 @@ remap data/chars/players/Baby/idle00.gif data/chars/players/Baby/MAp03.gif
 remap data/chars/players/Baby/idle00.gif data/chars/players/Baby/MAp04.gif
 
 anim	waiting
-	loop	1
-	offset	1 -542
+	loop	1 1 
+	offset	0 -200
+	delay	8
+	frame   data/chars/players/Baby/select101.gif
 	delay	16
-	frame   data/chars/players/Baby/select01.gif
+	frame   data/chars/players/Baby/select102.gif
+	frame   data/chars/players/Baby/select103.gif
+
+
 
 
 anim	Select
 	loop	0
-	offset	1 -542
+	offset	0 -200
 	delay	3
-	frame   data/chars/players/Baby/select00.gif
-	frame   data/chars/players/Baby/select01.gif
-	frame   data/chars/players/Baby/select00.gif
-	frame   data/chars/players/Baby/select01.gif
-	frame   data/chars/players/Baby/select00.gif
-	frame   data/chars/players/Baby/select01.gif
-	frame   data/chars/players/Baby/select00.gif
-	frame   data/chars/players/Baby/select01.gif
-	frame   data/chars/players/Baby/select00.gif
-	frame   data/chars/players/Baby/select01.gif
-	frame   data/chars/players/Baby/select00.gif
-	frame   data/chars/players/Baby/select01.gif
+	frame   data/chars/players/Baby/select100.gif
+	frame   data/chars/players/Baby/select102.gif
+	frame   data/chars/players/Baby/select100.gif
+	frame   data/chars/players/Baby/select102.gif
+	frame   data/chars/players/Baby/select100.gif
+	frame   data/chars/players/Baby/select102.gif
+	frame   data/chars/players/Baby/select100.gif
+	frame   data/chars/players/Baby/select102.gif
+	frame   data/chars/players/Baby/select100.gif
+	frame   data/chars/players/Baby/select102.gif
+	frame   data/chars/players/Baby/select100.gif
+	frame   data/chars/players/Baby/select102.gif
+	frame   data/chars/players/Baby/select100.gif
+	frame   data/chars/players/Baby/select102.gif
 
 anim Pain5
 	loop	0

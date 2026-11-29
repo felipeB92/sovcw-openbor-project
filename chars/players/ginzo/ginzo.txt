@@ -43,29 +43,35 @@ remap data/chars/players/Ginzo/idle00.gif data/chars/players/Ginzo/MAp03.gif
 remap data/chars/players/Ginzo/idle00.gif data/chars/players/Ginzo/MAp04.gif
 
 anim	waiting
-	loop	0
-	offset	1 -542
-	delay	240
-	frame   data/chars/players/Ginzo/select01.gif
+	loop	1 1 
+	offset	0 -200
+	delay	8
+	frame   data/chars/players/Ginzo/select101.gif
 	delay	16
-	frame   data/chars/players/Ginzo/select02.gif
+	frame   data/chars/players/Ginzo/select102.gif
+	frame   data/chars/players/Ginzo/select103.gif
+
+
+
 
 anim	Select
 	loop	0
-	offset	1 -542
+	offset	0 -200
 	delay	3
-	frame   data/chars/players/Ginzo/select00.gif
-	frame   data/chars/players/Ginzo/select02.gif
-	frame   data/chars/players/Ginzo/select00.gif
-	frame   data/chars/players/Ginzo/select02.gif
-	frame   data/chars/players/Ginzo/select00.gif
-	frame   data/chars/players/Ginzo/select02.gif
-	frame   data/chars/players/Ginzo/select00.gif
-	frame   data/chars/players/Ginzo/select02.gif
-	frame   data/chars/players/Ginzo/select00.gif
-	frame   data/chars/players/Ginzo/select02.gif
-	frame   data/chars/players/Ginzo/select00.gif
-	frame   data/chars/players/Ginzo/select02.gif
+	frame   data/chars/players/Ginzo/select100.gif
+	frame   data/chars/players/Ginzo/select102.gif
+	frame   data/chars/players/Ginzo/select100.gif
+	frame   data/chars/players/Ginzo/select102.gif
+	frame   data/chars/players/Ginzo/select100.gif
+	frame   data/chars/players/Ginzo/select102.gif
+	frame   data/chars/players/Ginzo/select100.gif
+	frame   data/chars/players/Ginzo/select102.gif
+	frame   data/chars/players/Ginzo/select100.gif
+	frame   data/chars/players/Ginzo/select102.gif
+	frame   data/chars/players/Ginzo/select100.gif
+	frame   data/chars/players/Ginzo/select102.gif
+	frame   data/chars/players/Ginzo/select100.gif
+	frame   data/chars/players/Ginzo/select102.gif
 
 anim Pain5
 	loop	0

@@ -41,30 +41,35 @@ remap data/chars/players/Axel/idle00.gif data/chars/players/Axel/MAp03.gif
 remap data/chars/players/Axel/idle00.gif data/chars/players/Axel/MAp04.gif
 
 anim	waiting
-	loop	1
+	loop	1 1 
 	offset	0 -200
+	delay	8
+	frame   data/chars/players/Axel/select101.gif
 	delay	16
-	frame   data/chars/players/axel/select101.gif
+	frame   data/chars/players/Axel/select102.gif
+	frame   data/chars/players/Axel/select103.gif
+
+
 
 
 anim	Select
 	loop	0
-	offset	43 147
+	offset	0 -200
 	delay	3
-	frame   data/chars/players/axel/select100.gif
-	frame   data/chars/players/axel/select101.gif
-	frame   data/chars/players/axel/select100.gif
-	frame   data/chars/players/axel/select101.gif
-	frame   data/chars/players/axel/select100.gif
-	frame   data/chars/players/axel/select101.gif
-	frame   data/chars/players/axel/select100.gif
-	frame   data/chars/players/axel/select101.gif
-	frame   data/chars/players/axel/select100.gif
-	frame   data/chars/players/axel/select101.gif
-	frame   data/chars/players/axel/select100.gif
-	frame   data/chars/players/axel/select101.gif
-	frame   data/chars/players/axel/select100.gif
-	frame   data/chars/players/axel/select101.gif
+	frame   data/chars/players/Axel/select100.gif
+	frame   data/chars/players/Axel/select102.gif
+	frame   data/chars/players/Axel/select100.gif
+	frame   data/chars/players/Axel/select102.gif
+	frame   data/chars/players/Axel/select100.gif
+	frame   data/chars/players/Axel/select102.gif
+	frame   data/chars/players/Axel/select100.gif
+	frame   data/chars/players/Axel/select102.gif
+	frame   data/chars/players/Axel/select100.gif
+	frame   data/chars/players/Axel/select102.gif
+	frame   data/chars/players/Axel/select100.gif
+	frame   data/chars/players/Axel/select102.gif
+	frame   data/chars/players/Axel/select100.gif
+	frame   data/chars/players/Axel/select102.gif
 
 anim PAin5
 	loop	0

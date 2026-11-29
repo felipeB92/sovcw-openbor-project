@@ -21,9 +21,9 @@ Scoreformat 	0
 
 
 
-p1smenu			32     -194    250 	210
-p2smenu			1     -814   221	210
-p3smenu			1     -1086  371	210
+p1smenu			3     -194    250 	210
+p2smenu			330   -194   221	210
+p3smenu			165   -194   371	210
 p4smenu			1     1      71         210
 
 p1icon			8   4
