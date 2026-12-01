@@ -89,6 +89,32 @@ know	Ginzo_Knife  data/chars/Players/Ginzo/Ginzo_Knife.txt
 know	Ginzo_  data/chars/Players/Ginzo/Ginzo_.txt
 know	Ginzo__  data/chars/Players/Ginzo/Ginzo__.txt
 
+load	Cody 		data/chars/Players/Cody/Cody.txt
+know	Cody_   	data/chars/Players/Cody/Cody_.txt
+know	Cody_Pipe 	data/chars/Players/Cody/Cody_pipe.txt
+know	Cody_Knife 	data/chars/Players/Cody/Cody_Knife.txt
+know	CodyP01 	data/chars/Players/Cody/CodyP01.txt
+know	CodyP02 	data/chars/Players/Cody/CodyP02.txt
+know	CodyP03 	data/chars/Players/Cody/CodyP03.txt
+
+
+load	HAggar		data/chars/Players/HAggar/Haggar.txt
+know	HAggar_	        data/chars/Players/HAggar/Haggar_.txt
+know	HAggar__	data/chars/Players/HAggar/Haggar__.txt
+know	HAggar_pipe	data/chars/Players/HAggar/Haggar_pipe.txt
+know	HAggar_Knife	data/chars/Players/HAggar/Haggar_Knife.txt
+know	HAggarP01	data/chars/Players/HAggar/HaggarP01.txt
+know	HAggarP02	data/chars/Players/HAggar/HaggarP02.txt
+
+load	Guy 		data/chars/Players/Guy/Guy.txt
+know	Guy_    	data/chars/Players/Guy/Guy_.txt
+know	Guy_pipe	data/chars/Players/Guy/Guy_pipe.txt
+know	Guy_Knife	data/chars/Players/Guy/Guy_Knife.txt
+know	GuyP01 		data/chars/Players/Guy/GuyP01.txt
+know	GuyP02 		data/chars/Players/Guy/GuyP02.txt
+know	GuyP03 		data/chars/Players/Guy/GuyP03.txt
+know	GuyP04 		data/chars/Players/Guy/GuyP04.txt
+
 
 load	Terry		data/chars/Players/Terry/Terry.txt
 know	Terry_		data/chars/Players/Terry/Terry_.txt
@@ -160,30 +186,8 @@ know	Leonardo__ 	data/chars/Players/leonardo/Leonardo__.txt
 
 
 
-load	Cody 		data/chars/Players/Cody/Cody.txt
-know	Cody_   	data/chars/Players/Cody/Cody_.txt
-know	Cody_Pipe 	data/chars/Players/Cody/Cody_pipe.txt
-know	Cody_Knife 	data/chars/Players/Cody/Cody_Knife.txt
-know	CodyP01 	data/chars/Players/Cody/CodyP01.txt
-know	CodyP02 	data/chars/Players/Cody/CodyP02.txt
-know	CodyP03 	data/chars/Players/Cody/CodyP03.txt
 
-load	Guy 		data/chars/Players/Guy/Guy.txt
-know	Guy_    	data/chars/Players/Guy/Guy_.txt
-know	Guy_pipe	data/chars/Players/Guy/Guy_pipe.txt
-know	Guy_Knife	data/chars/Players/Guy/Guy_Knife.txt
-know	GuyP01 		data/chars/Players/Guy/GuyP01.txt
-know	GuyP02 		data/chars/Players/Guy/GuyP02.txt
-know	GuyP03 		data/chars/Players/Guy/GuyP03.txt
-know	GuyP04 		data/chars/Players/Guy/GuyP04.txt
 
-load	HAggar		data/chars/Players/HAggar/Haggar.txt
-know	HAggar_	        data/chars/Players/HAggar/Haggar_.txt
-know	HAggar__	data/chars/Players/HAggar/Haggar__.txt
-know	HAggar_pipe	data/chars/Players/HAggar/Haggar_pipe.txt
-know	HAggar_Knife	data/chars/Players/HAggar/Haggar_Knife.txt
-know	HAggarP01	data/chars/Players/HAggar/HaggarP01.txt
-know	HAggarP02	data/chars/Players/HAggar/HaggarP02.txt
 
 load	HannaH  	data/chars/Players/Hannah/Hannah.txt
 know	HannaH_  	data/chars/Players/Hannah/Hannah_.txt
