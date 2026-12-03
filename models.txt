@@ -115,6 +115,34 @@ know	GuyP02 		data/chars/Players/Guy/GuyP02.txt
 know	GuyP03 		data/chars/Players/Guy/GuyP03.txt
 know	GuyP04 		data/chars/Players/Guy/GuyP04.txt
 
+load	JAck  	data/chars/Players/JAck/Jack.txt
+know	JAckP01  data/chars/Players/JAck/JackP01.txt
+know	JAckP02  data/chars/Players/JAck/JackP02.txt
+know	JAckP03  data/chars/Players/JAck/JackP03.txt
+know	JAckP04  data/chars/Players/JAck/JackP04.txt
+know	JAck_  data/chars/Players/JAck/Jack_.txt
+know	JAck__ data/chars/Players/JAck/Jack__.txt
+know	JAck_pipe  data/chars/Players/JAck/Jack_pipe.txt
+know	JAck_Knife data/chars/Players/JAck/Jack_Knife.txt
+
+
+load	HannaH  	data/chars/Players/Hannah/Hannah.txt
+know	HannaH_  	data/chars/Players/Hannah/Hannah_.txt
+know	HannaHP01  	data/chars/Players/Hannah/HannahP01.txt
+know	HannaHP02  	data/chars/Players/Hannah/HannahP02.txt
+know	HannaHP03  	data/chars/Players/Hannah/HannahP03.txt
+know	HannaH_Pipe  	data/chars/Players/Hannah/Hannah_pipe.txt
+know	HannaH_Knife  	data/chars/Players/Hannah/Hannah_Knife.txt
+
+load	Mustapha  	data/chars/Players/Mustapha/Mustapha.txt
+know	Mustapha_  	data/chars/Players/Mustapha/Mustapha_.txt
+know	MustaphaP01  	data/chars/Players/Mustapha/MustaphaP01.txt
+know	MustaphaP02  	data/chars/Players/Mustapha/MustaphaP02.txt
+know	MustaphaP03  	data/chars/Players/Mustapha/MustaphaP03.txt
+know	MustaphaP04  	data/chars/Players/Mustapha/MustaphaP04.txt
+know	Mustapha_Pipe  	data/chars/Players/Mustapha/Mustapha_pipe.txt
+know	Mustapha_Knife  data/chars/Players/Mustapha/Mustapha_Knife.txt
+
 
 load	Terry		data/chars/Players/Terry/Terry.txt
 know	Terry_		data/chars/Players/Terry/Terry_.txt
@@ -181,43 +209,6 @@ know	Leonardo_knife 	data/chars/Players/leonardo/Leonardo_knife.txt
 know	Leonardo_Pipe 	data/chars/Players/leonardo/Leonardo_Pipe.txt
 know	Leonardo_ 	data/chars/Players/leonardo/Leonardo_.txt
 know	Leonardo__ 	data/chars/Players/leonardo/Leonardo__.txt
-
-
-
-
-
-
-
-
-load	HannaH  	data/chars/Players/Hannah/Hannah.txt
-know	HannaH_  	data/chars/Players/Hannah/Hannah_.txt
-know	HannaHP01  	data/chars/Players/Hannah/HannahP01.txt
-know	HannaHP02  	data/chars/Players/Hannah/HannahP02.txt
-know	HannaHP03  	data/chars/Players/Hannah/HannahP03.txt
-know	HannaH_Pipe  	data/chars/Players/Hannah/Hannah_pipe.txt
-know	HannaH_Knife  	data/chars/Players/Hannah/Hannah_Knife.txt
-
-load	Mustapha  	data/chars/Players/Mustapha/Mustapha.txt
-know	Mustapha_  	data/chars/Players/Mustapha/Mustapha_.txt
-know	MustaphaP01  	data/chars/Players/Mustapha/MustaphaP01.txt
-know	MustaphaP02  	data/chars/Players/Mustapha/MustaphaP02.txt
-know	MustaphaP03  	data/chars/Players/Mustapha/MustaphaP03.txt
-know	MustaphaP04  	data/chars/Players/Mustapha/MustaphaP04.txt
-know	Mustapha_Pipe  	data/chars/Players/Mustapha/Mustapha_pipe.txt
-know	Mustapha_Knife  data/chars/Players/Mustapha/Mustapha_Knife.txt
-
-load	JAck  	data/chars/Players/JAck/Jack.txt
-know	JAckP01  data/chars/Players/JAck/JackP01.txt
-know	JAckP02  data/chars/Players/JAck/JackP02.txt
-know	JAckP03  data/chars/Players/JAck/JackP03.txt
-know	JAckP04  data/chars/Players/JAck/JackP04.txt
-know	JAck_  data/chars/Players/JAck/Jack_.txt
-know	JAck__ data/chars/Players/JAck/Jack__.txt
-know	JAck_pipe  data/chars/Players/JAck/Jack_pipe.txt
-know	JAck_Knife data/chars/Players/JAck/Jack_Knife.txt
-
-
-
 
 #Secret_Players
 
