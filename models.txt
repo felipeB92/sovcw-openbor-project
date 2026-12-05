@@ -143,6 +143,27 @@ know	MustaphaP04  	data/chars/Players/Mustapha/MustaphaP04.txt
 know	Mustapha_Pipe  	data/chars/Players/Mustapha/Mustapha_pipe.txt
 know	Mustapha_Knife  data/chars/Players/Mustapha/Mustapha_Knife.txt
 
+load	Donatello	data/chars/Players/Donatello/Donatello.txt
+know	Donatello_Knife	data/chars/Players/Donatello/Donatello_Knife.txt
+know	Donatello_Pipe	data/chars/Players/Donatello/Donatello_Pipe.txt
+know	DonatelloP01	data/chars/Players/Donatello/DonatelloP01.txt
+know	DonatelloP02	data/chars/Players/Donatello/DonatelloP02.txt
+know	Donatello_	data/chars/Players/Donatello/Donatello_.txt
+
+load	Raphael 	data/chars/Players/Raphael/Raphael.txt
+know	RaphaelP01 	data/chars/Players/Raphael/RaphaelP01.txt
+know	Raphael_knife	data/chars/Players/Raphael/Raphael_knife.txt
+know	Raphael_Pipe	data/chars/Players/Raphael/Raphael_Pipe.txt
+know	Raphael_	data/chars/Players/Raphael/Raphael_.txt
+
+load	Leonardo 	data/chars/Players/leonardo/Leonardo.txt
+know	LeonardoP01 	data/chars/Players/leonardo/LeonardoP01.txt
+know	LeonardoP02 	data/chars/Players/leonardo/LeonardoP02.txt
+know	Leonardo_knife 	data/chars/Players/leonardo/Leonardo_knife.txt
+know	Leonardo_Pipe 	data/chars/Players/leonardo/Leonardo_Pipe.txt
+know	Leonardo_ 	data/chars/Players/leonardo/Leonardo_.txt
+know	Leonardo__ 	data/chars/Players/leonardo/Leonardo__.txt
+
 
 load	Terry		data/chars/Players/Terry/Terry.txt
 know	Terry_		data/chars/Players/Terry/Terry_.txt
@@ -189,26 +210,6 @@ know	Chunli_Knife	data/chars/Players/Chunli/Chunli_Knife.txt
 know	Chunli_ 	data/chars/Players/Chunli/Chunli_.txt
 know	Chunli__ 	data/chars/Players/Chunli/Chunli__.txt
 
-load	Donatello	data/chars/Players/Donatello/Donatello.txt
-know	Donatello_Knife	data/chars/Players/Donatello/Donatello_Knife.txt
-know	Donatello_Pipe	data/chars/Players/Donatello/Donatello_Pipe.txt
-know	DonatelloP01	data/chars/Players/Donatello/DonatelloP01.txt
-know	DonatelloP02	data/chars/Players/Donatello/DonatelloP02.txt
-know	Donatello_	data/chars/Players/Donatello/Donatello_.txt
-
-load	Raphael 	data/chars/Players/Raphael/Raphael.txt
-know	RaphaelP01 	data/chars/Players/Raphael/RaphaelP01.txt
-know	Raphael_knife	data/chars/Players/Raphael/Raphael_knife.txt
-know	Raphael_Pipe	data/chars/Players/Raphael/Raphael_Pipe.txt
-know	Raphael_	data/chars/Players/Raphael/Raphael_.txt
-
-load	Leonardo 	data/chars/Players/leonardo/Leonardo.txt
-know	LeonardoP01 	data/chars/Players/leonardo/LeonardoP01.txt
-know	LeonardoP02 	data/chars/Players/leonardo/LeonardoP02.txt
-know	Leonardo_knife 	data/chars/Players/leonardo/Leonardo_knife.txt
-know	Leonardo_Pipe 	data/chars/Players/leonardo/Leonardo_Pipe.txt
-know	Leonardo_ 	data/chars/Players/leonardo/Leonardo_.txt
-know	Leonardo__ 	data/chars/Players/leonardo/Leonardo__.txt
 
 #Secret_Players
 

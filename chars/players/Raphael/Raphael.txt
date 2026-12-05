@@ -43,28 +43,35 @@ remap data/chars/players/Raphael/Idle00.gif data/chars/players/Raphael/MAp04.gif
 
 
 anim	waiting
-	loop	1
-	offset	1 -542
-	delay	18
-	frame   data/chars/players/Raphael/select01.gif
-	frame   data/chars/players/Raphael/select02.gif
-	frame   data/chars/players/Raphael/select03.gif
-	frame   data/chars/players/Raphael/select04.gif
+	loop	1 1 
+	offset	0 -200
+	delay	8
+	frame   data/chars/players/Raphael/select101.gif
+	delay	16
+	frame   data/chars/players/Raphael/select102.gif
+	frame   data/chars/players/Raphael/select103.gif
+
+
+
 
 anim	Select
 	loop	0
-	offset	1 -542
+	offset	0 -200
 	delay	3
-	frame   data/chars/players/Raphael/select00.gif
-	frame   data/chars/players/Raphael/select01.gif
-	frame   data/chars/players/Raphael/select00.gif
-	frame   data/chars/players/Raphael/select01.gif
-	frame   data/chars/players/Raphael/select00.gif
-	frame   data/chars/players/Raphael/select01.gif
-	frame   data/chars/players/Raphael/select00.gif
-	frame   data/chars/players/Raphael/select01.gif
-	frame   data/chars/players/Raphael/select00.gif
-	frame   data/chars/players/Raphael/select01.gif
+	frame   data/chars/players/Raphael/select100.gif
+	frame   data/chars/players/Raphael/select102.gif
+	frame   data/chars/players/Raphael/select100.gif
+	frame   data/chars/players/Raphael/select102.gif
+	frame   data/chars/players/Raphael/select100.gif
+	frame   data/chars/players/Raphael/select102.gif
+	frame   data/chars/players/Raphael/select100.gif
+	frame   data/chars/players/Raphael/select102.gif
+	frame   data/chars/players/Raphael/select100.gif
+	frame   data/chars/players/Raphael/select102.gif
+	frame   data/chars/players/Raphael/select100.gif
+	frame   data/chars/players/Raphael/select102.gif
+	frame   data/chars/players/Raphael/select100.gif
+	frame   data/chars/players/Raphael/select102.gif
 
 
 anim Pain5

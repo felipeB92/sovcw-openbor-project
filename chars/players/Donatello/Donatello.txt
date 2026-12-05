@@ -45,30 +45,35 @@ remap data/chars/players/Donatello/MAp00.gif data/chars/players/Donatello/MAp04.
 
 
 anim	waiting
-	loop	1
-	offset	1 -542
-	delay	18
-	frame   data/chars/players/Donatello/select01.gif
-	frame   data/chars/players/Donatello/select02.gif
-	frame   data/chars/players/Donatello/select03.gif
-	frame   data/chars/players/Donatello/select04.gif
-	frame   data/chars/players/Donatello/select03.gif
-	frame   data/chars/players/Donatello/select02.gif
+	loop	1 1 
+	offset	0 -200
+	delay	8
+	frame   data/chars/players/Donatello/select101.gif
+	delay	16
+	frame   data/chars/players/Donatello/select102.gif
+	frame   data/chars/players/Donatello/select103.gif
+
+
+
 
 anim	Select
 	loop	0
-	offset	1 -542
+	offset	0 -200
 	delay	3
-	frame   data/chars/players/Donatello/select00.gif
-	frame   data/chars/players/Donatello/select01.gif
-	frame   data/chars/players/Donatello/select00.gif
-	frame   data/chars/players/Donatello/select01.gif
-	frame   data/chars/players/Donatello/select00.gif
-	frame   data/chars/players/Donatello/select01.gif
-	frame   data/chars/players/Donatello/select00.gif
-	frame   data/chars/players/Donatello/select01.gif
-	frame   data/chars/players/Donatello/select00.gif
-	frame   data/chars/players/Donatello/select01.gif
+	frame   data/chars/players/Donatello/select100.gif
+	frame   data/chars/players/Donatello/select102.gif
+	frame   data/chars/players/Donatello/select100.gif
+	frame   data/chars/players/Donatello/select102.gif
+	frame   data/chars/players/Donatello/select100.gif
+	frame   data/chars/players/Donatello/select102.gif
+	frame   data/chars/players/Donatello/select100.gif
+	frame   data/chars/players/Donatello/select102.gif
+	frame   data/chars/players/Donatello/select100.gif
+	frame   data/chars/players/Donatello/select102.gif
+	frame   data/chars/players/Donatello/select100.gif
+	frame   data/chars/players/Donatello/select102.gif
+	frame   data/chars/players/Donatello/select100.gif
+	frame   data/chars/players/Donatello/select102.gif
 
 
 anim Pain5
