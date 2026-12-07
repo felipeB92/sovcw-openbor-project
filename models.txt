@@ -173,6 +173,14 @@ know	Terry_pipe	data/chars/Players/Terry/Terry_Pipe.txt
 know	TerryP01	data/chars/Players/Terry/Terryp01.txt
 know	TerryP02	data/chars/Players/Terry/Terryp02.txt
 
+load	Andy		data/chars/Players/Andy/Andy.txt
+know	Andy_		data/chars/Players/Andy/Andy_.txt
+know	AndyP01		data/chars/Players/Andy/AndyP01.txt
+know	AndyP02		data/chars/Players/Andy/AndyP02.txt
+know	Andy_Knife	data/chars/Players/Andy/Andy_Knife.txt
+know	Andy_Pipe	data/chars/Players/Andy/Andy_Pipe.txt
+
+
 load	Joe_Higashi	data/chars/Players/Joe/Joe_Higashi.txt
 know	Joe_Higashi_	data/chars/Players/Joe/Joe_Higashi_.txt
 know	Joe_HigashiP01	data/chars/Players/Joe/Joe_HigashiP01.txt
@@ -181,12 +189,6 @@ know	Joe_HigashiP03	data/chars/Players/Joe/Joe_HigashiP03.txt
 know	Joe_Higashi_Knife	data/chars/Players/Joe/Joe_Higashi_Knife.txt
 know	Joe_Higashi_Pipe	data/chars/Players/Joe/Joe_Higashi_Pipe.txt
 
-load	Andy		data/chars/Players/Andy/Andy.txt
-know	Andy_		data/chars/Players/Andy/Andy_.txt
-know	AndyP01		data/chars/Players/Andy/AndyP01.txt
-know	AndyP02		data/chars/Players/Andy/AndyP02.txt
-know	Andy_Knife	data/chars/Players/Andy/Andy_Knife.txt
-know	Andy_Pipe	data/chars/Players/Andy/Andy_Pipe.txt
 
 load	Ryu		data/chars/Players/Ryu/Ryu.txt
 know	RyuP01		data/chars/Players/Ryu/RyuP01.txt

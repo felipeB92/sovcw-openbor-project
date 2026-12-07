@@ -45,31 +45,36 @@ remap data/chars/players/Terry/idle00.gif data/chars/players/Terry/MAp04.gif
 
 
 
-anim Pain5
+anim	waiting
+	loop	1 1 
+	offset	0 -200
+	delay	8
+	frame   data/chars/players/Terry/select101.gif
+	delay	16
+	frame   data/chars/players/Terry/select102.gif
+	frame   data/chars/players/Terry/select103.gif
+
+
+
+
+anim	Select
 	loop	0
-	delay	12
-	offset	75 112
-        Range 0 40
-        Rangez -10 10
-	bbox	64 36 24 75
-	frame   data/chars/players/Terry/idle00.gif
-	@cmd  spawn01  "Joe_Higashi_"  -5  0  10
-	@cmd  spawn01  "Andy_"  5  0  -10
-	frame   data/chars/players/Terry/idle01.gif
-
-anim idle
-	loop	1
-	delay	12
-	offset	75 112
-	bbox	64 35 27 67
-	frame   data/chars/players/Terry/idle00.gif
-	@cmd	depost 0
-	@cmd	throw 15 0.7 0.7 1 0 -1
-	@cmd	clearL
-	frame   data/chars/players/Terry/idle01.gif
-	frame   data/chars/players/Terry/idle02.gif
-	frame   data/chars/players/Terry/idle03.gif
-
+	offset	0 -200
+	delay	3
+	frame   data/chars/players/Terry/select100.gif
+	frame   data/chars/players/Terry/select102.gif
+	frame   data/chars/players/Terry/select100.gif
+	frame   data/chars/players/Terry/select102.gif
+	frame   data/chars/players/Terry/select100.gif
+	frame   data/chars/players/Terry/select102.gif
+	frame   data/chars/players/Terry/select100.gif
+	frame   data/chars/players/Terry/select102.gif
+	frame   data/chars/players/Terry/select100.gif
+	frame   data/chars/players/Terry/select102.gif
+	frame   data/chars/players/Terry/select100.gif
+	frame   data/chars/players/Terry/select102.gif
+	frame   data/chars/players/Terry/select100.gif
+	frame   data/chars/players/Terry/select102.gif
 
 
 anim walk
