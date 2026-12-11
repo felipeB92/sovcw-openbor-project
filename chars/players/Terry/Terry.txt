@@ -77,6 +77,20 @@ anim	Select
 	frame   data/chars/players/Terry/select102.gif
 
 
+anim idle
+	loop	1
+	delay	12
+	offset	75 112
+	bbox	64 35 27 67
+	frame   data/chars/players/Terry/idle00.gif
+	@cmd	depost 0
+	@cmd	throw 15 0.7 0.7 1 0 -1
+	@cmd	clearL
+	frame   data/chars/players/Terry/idle01.gif
+	frame   data/chars/players/Terry/idle02.gif
+	frame   data/chars/players/Terry/idle03.gif
+
+
 anim walk
 	loop	1
 	delay	16

@@ -45,28 +45,35 @@ remap data/chars/players/Chunli/idle00.gif data/chars/players/Chunli/MAp04.gif
 
 
 anim	waiting
-	loop	1
-	offset	1 -542
-	delay	17
-	frame   data/chars/players/Chunli/select01.gif
-	frame   data/chars/players/Chunli/select02.gif
-	frame   data/chars/players/Chunli/select03.gif
-	frame   data/chars/players/Chunli/select04.gif
+	loop	1 1 
+	offset	0 -200
+	delay	8
+	frame   data/chars/players/Chunli/select101.gif
+	delay	16
+	frame   data/chars/players/Chunli/select102.gif
+	frame   data/chars/players/Chunli/select103.gif
+
+
+
 
 anim	Select
 	loop	0
-	offset	1 -542
+	offset	0 -200
 	delay	3
-	frame   data/chars/players/Chunli/select00.gif
-	frame   data/chars/players/Chunli/select01.gif
-	frame   data/chars/players/Chunli/select00.gif
-	frame   data/chars/players/Chunli/select01.gif
-	frame   data/chars/players/Chunli/select00.gif
-	frame   data/chars/players/Chunli/select01.gif
-	frame   data/chars/players/Chunli/select00.gif
-	frame   data/chars/players/Chunli/select01.gif
-	frame   data/chars/players/Chunli/select00.gif
-	frame   data/chars/players/Chunli/select01.gif
+	frame   data/chars/players/Chunli/select100.gif
+	frame   data/chars/players/Chunli/select102.gif
+	frame   data/chars/players/Chunli/select100.gif
+	frame   data/chars/players/Chunli/select102.gif
+	frame   data/chars/players/Chunli/select100.gif
+	frame   data/chars/players/Chunli/select102.gif
+	frame   data/chars/players/Chunli/select100.gif
+	frame   data/chars/players/Chunli/select102.gif
+	frame   data/chars/players/Chunli/select100.gif
+	frame   data/chars/players/Chunli/select102.gif
+	frame   data/chars/players/Chunli/select100.gif
+	frame   data/chars/players/Chunli/select102.gif
+	frame   data/chars/players/Chunli/select100.gif
+	frame   data/chars/players/Chunli/select102.gif
 
 anim Pain5
 	loop	0
