@@ -44,33 +44,35 @@ Com f f  freespecial2
 
 
 anim	waiting
-	loop	1
-	offset	1 -542
-	delay	12
-	frame   data/chars/players/Morph/select01.gif
-	frame   data/chars/players/Morph/select02.gif
-	frame   data/chars/players/Morph/select03.gif
-	frame   data/chars/players/Morph/select04.gif
-	frame   data/chars/players/Morph/select05.gif
-	frame   data/chars/players/Morph/select06.gif
+	loop	1 1
+	offset	0 -200
+	delay	8
+	frame   data/chars/players/Morph/select101.gif
+	delay	16
+	frame   data/chars/players/Morph/select102.gif
+	frame   data/chars/players/Morph/select103.gif
+
+
 
 
 anim	Select
 	loop	0
-	offset	1 -542
+	offset	0 -200
 	delay	3
-	frame   data/chars/players/Morph/select00.gif
-	frame   data/chars/players/Morph/select01.gif
-	frame   data/chars/players/Morph/select00.gif
-	frame   data/chars/players/Morph/select01.gif
-	frame   data/chars/players/Morph/select00.gif
-	frame   data/chars/players/Morph/select01.gif
-	frame   data/chars/players/Morph/select00.gif
-	frame   data/chars/players/Morph/select01.gif
-	frame   data/chars/players/Morph/select00.gif
-	frame   data/chars/players/Morph/select01.gif
-	frame   data/chars/players/Morph/select00.gif
-	frame   data/chars/players/Morph/select01.gif
+	frame   data/chars/players/Morph/select100.gif
+	frame   data/chars/players/Morph/select102.gif
+	frame   data/chars/players/Morph/select100.gif
+	frame   data/chars/players/Morph/select102.gif
+	frame   data/chars/players/Morph/select100.gif
+	frame   data/chars/players/Morph/select102.gif
+	frame   data/chars/players/Morph/select100.gif
+	frame   data/chars/players/Morph/select102.gif
+	frame   data/chars/players/Morph/select100.gif
+	frame   data/chars/players/Morph/select102.gif
+	frame   data/chars/players/Morph/select100.gif
+	frame   data/chars/players/Morph/select102.gif
+	frame   data/chars/players/Morph/select100.gif
+	frame   data/chars/players/Morph/select102.gif
 
 
 anim Pain5
@@ -125,7 +127,7 @@ anim idle
 
 anim Freespecial2
 	loop	0
-	delay	4
+	delay	2
 	offset	21 97
 	bbox	14 36 18 62
         cancel	0 3 0 A freespecial
@@ -133,6 +135,7 @@ anim Freespecial2
 	frame   data/chars/players/Morph/dash01.gif
         @cmd dasher 2 0 0
 		bbox  0
+		delay  4
 	frame   data/chars/players/Morph/dash02.gif
 		bbox  8  67  26  27
 	frame   data/chars/players/Morph/dash03.gif
@@ -141,7 +144,7 @@ anim Freespecial2
 	frame   data/chars/players/Morph/dash03.gif
 	frame   data/chars/players/Morph/dash04.gif
 	frame   data/chars/players/Morph/dash05.gif
-		delay  4
+		delay  1
         @cmd dasher 0 0 0
 	frame   data/chars/players/Morph/dash06.gif
 	frame   data/chars/players/Morph/dash07.gif
@@ -194,7 +197,7 @@ anim Follow1
 	frame   data/chars/players/Morph/Ra12.gif
         @cmd dasher 0 0 0
 	frame   data/chars/players/Morph/Ra13.gif
-		attack2  20  8  61  39  10  1  0  0  0  15
+		attack2  20  8  61  39  10  1  0  0  15  15
 	frame   data/chars/players/Morph/Ra14.gif
 	frame   data/chars/players/Morph/Ra15.gif
 	frame   data/chars/players/Morph/Ra16.gif
@@ -233,7 +236,7 @@ anim Follow10
 	@cmd	depost 0
 	@cmd	throw 15 0.7 0.7 1 0 -1
 	@cmd	clearL
-	attack1  55  30  39  60  0  1  0  0  0  15
+	attack1  -5  -5  47  74  0  1  0  0  0  15
 	frame	data/chars/players/Morph/Get00.gif
 	frame	data/chars/players/Morph/Get01.gif
 
@@ -246,7 +249,7 @@ anim Follow11
 	@cmd	depost 0
 	@cmd	throw 15 0.7 0.7 1 0 -1
 	@cmd	clearL
-	attack1  59  31  33  61  0  1  0  0  0  15
+	attack1  -2  -5  40  74  0  1  0  0  0  15
 	frame	data/chars/players/Morph/Get00.gif
 	frame	data/chars/players/Morph/Get01.gif
 
@@ -331,7 +334,7 @@ anim jumpforward
 
 anim attack1
 	loop	0
-	delay	6
+	delay	4
 	offset	16 71
         hitflash	Fraco
 	bbox	7 3 21 68
@@ -339,10 +342,9 @@ anim attack1
         Sound	data/sounds/golpes/Soco.wav
         hitfx	data/sounds/golpes/Fraco.wav
 	frame	data/chars/players/Morph/a100.gif
-		attack1  4  11  54  11  7  0  0  0  0  10
-		delay  7
+		attack1  4  11  54  11  7  0  0  0  3  10
+		delay  5
 	frame	data/chars/players/Morph/a101.gif
-		delay  3
 		Attack1  0
 	frame	data/chars/players/Morph/a100.gif
 
@@ -354,7 +356,7 @@ anim attack2
 	frame	data/chars/players/Morph/00.gif
 	frame	data/chars/players/Morph/01.gif
 	frame	data/chars/players/Morph/02.gif
-	delay	4
+	delay	3
 	offset	36 78
         hitflash	MEdio
 	bbox	23 6 26 56
@@ -366,7 +368,7 @@ anim attack2
 		attack2  42  12  31  21  5  0  1  0  0  10
 	frame	data/chars/players/Morph/a202.gif
 		delay  4
-		attack1  39  16  55  20  5  0  1  0  0  10
+		attack1  39  16  55  20  5  0  1  0  5  10
 	frame	data/chars/players/Morph/a203.gif
 	frame	data/chars/players/Morph/a204.gif
 	frame	data/chars/players/Morph/a205.gif
@@ -380,7 +382,7 @@ anim attack3
 	frame	data/chars/players/Morph/00.gif
 	frame	data/chars/players/Morph/01.gif
 	frame	data/chars/players/Morph/02.gif
-	delay	4
+	delay	3
 	offset	36 91
 	bbox	26 16 23 76
         hitflash	Forte
@@ -393,7 +395,7 @@ anim attack3
 		delay  4
 		attack2  22  26  44  16  10  1  0  0  0  15
 	frame	data/chars/players/Morph/a302.gif
-		attack1  19  28  70  22  10  1  0  0  0  15
+		attack1  19  28  70  22  10  1  0  0  15  15
 	frame  data/chars/players/Morph/a303.gif
 		attack1  24  33  71  19  10  1  0  0  0  15
 	frame  data/chars/players/Morph/a304.gif
@@ -612,7 +614,7 @@ anim special2
 	frame	data/chars/players/Morph/sp201.gif
 	frame	data/chars/players/Morph/sp202.gif
 	frame	data/chars/players/Morph/sp203.gif
-		attack7  8  14  140  33  25  1  1  0  0  15
+		attack7  8  14  140  33  25  1  1  0  35  15
 		delay  4
         @cmd dasher 2 0 0
 	frame	data/chars/players/Morph/sp204.gif
@@ -657,7 +659,7 @@ anim special
 	frame	data/chars/players/Morph/Sp100.gif
 	frame	data/chars/players/Morph/Sp101.gif
 	@cmd  spawn01  "MorphP01"  0  0  1
-		attack1  15  24  88  90  25  1  1  0  0  15
+		attack1  15  24  88  90  25  1  1  0  35  15
 	frame	data/chars/players/Morph/Sp102.gif
 	frame	data/chars/players/Morph/Sp103.gif
 	frame	data/chars/players/Morph/Sp104.gif
