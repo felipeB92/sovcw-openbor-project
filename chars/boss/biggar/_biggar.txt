@@ -34,25 +34,35 @@ remap data/chars/Boss/Biggar/idle00.gif data/chars/Boss/Biggar/MAp03.gif
 remap data/chars/Boss/Biggar/idle00.gif data/chars/Boss/Biggar/MAp04.gif
 
 anim	waiting
-	loop	1
-	offset	1 -542
-	delay	12
-	frame   data/chars/Boss/Biggar/Select01.gif
+	loop	1 1 
+	offset	0 -200
+	delay	8
+	frame   data/chars/Boss/Biggar/select101.gif
+	delay	16
+	frame   data/chars/Boss/Biggar/select102.gif
+	frame   data/chars/Boss/Biggar/select103.gif
+
+
+
 
 anim	Select
 	loop	0
-	offset	1 -542
+	offset	0 -200
 	delay	3
-	frame   data/chars/Boss/Biggar/Select00.gif
-	frame   data/chars/Boss/Biggar/Select01.gif
-	frame   data/chars/Boss/Biggar/Select00.gif
-	frame   data/chars/Boss/Biggar/Select01.gif
-	frame   data/chars/Boss/Biggar/Select00.gif
-	frame   data/chars/Boss/Biggar/Select01.gif
-	frame   data/chars/Boss/Biggar/Select00.gif
-	frame   data/chars/Boss/Biggar/Select01.gif
-	frame   data/chars/Boss/Biggar/Select00.gif
-	frame   data/chars/Boss/Biggar/Select01.gif
+	frame   data/chars/Boss/Biggar/select100.gif
+	frame   data/chars/Boss/Biggar/select102.gif
+	frame   data/chars/Boss/Biggar/select100.gif
+	frame   data/chars/Boss/Biggar/select102.gif
+	frame   data/chars/Boss/Biggar/select100.gif
+	frame   data/chars/Boss/Biggar/select102.gif
+	frame   data/chars/Boss/Biggar/select100.gif
+	frame   data/chars/Boss/Biggar/select102.gif
+	frame   data/chars/Boss/Biggar/select100.gif
+	frame   data/chars/Boss/Biggar/select102.gif
+	frame   data/chars/Boss/Biggar/select100.gif
+	frame   data/chars/Boss/Biggar/select102.gif
+	frame   data/chars/Boss/Biggar/select100.gif
+	frame   data/chars/Boss/Biggar/select102.gif
 
 anim get
 	loop	0

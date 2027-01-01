@@ -31,25 +31,35 @@ remap data/chars/Boss/Abadede/idle00.gif data/chars/Boss/Abadede/MAp03.gif
 remap data/chars/Boss/Abadede/idle00.gif data/chars/Boss/Abadede/MAp04.gif
 
 anim	waiting
-	loop	1
-	offset	1 -542
-	delay	12
-	frame   data/chars/Boss/Abadede/Select01.gif
+	loop	1 1 
+	offset	0 -200
+	delay	8
+	frame   data/chars/Boss/Abadede/select101.gif
+	delay	16
+	frame   data/chars/Boss/Abadede/select102.gif
+	frame   data/chars/Boss/Abadede/select103.gif
+
+
+
 
 anim	Select
 	loop	0
-	offset	1 -542
+	offset	0 -200
 	delay	3
-	frame   data/chars/Boss/Abadede/Select00.gif
-	frame   data/chars/Boss/Abadede/Select01.gif
-	frame   data/chars/Boss/Abadede/Select00.gif
-	frame   data/chars/Boss/Abadede/Select01.gif
-	frame   data/chars/Boss/Abadede/Select00.gif
-	frame   data/chars/Boss/Abadede/Select01.gif
-	frame   data/chars/Boss/Abadede/Select00.gif
-	frame   data/chars/Boss/Abadede/Select01.gif
-	frame   data/chars/Boss/Abadede/Select00.gif
-	frame   data/chars/Boss/Abadede/Select01.gif
+	frame   data/chars/Boss/Abadede/select100.gif
+	frame   data/chars/Boss/Abadede/select102.gif
+	frame   data/chars/Boss/Abadede/select100.gif
+	frame   data/chars/Boss/Abadede/select102.gif
+	frame   data/chars/Boss/Abadede/select100.gif
+	frame   data/chars/Boss/Abadede/select102.gif
+	frame   data/chars/Boss/Abadede/select100.gif
+	frame   data/chars/Boss/Abadede/select102.gif
+	frame   data/chars/Boss/Abadede/select100.gif
+	frame   data/chars/Boss/Abadede/select102.gif
+	frame   data/chars/Boss/Abadede/select100.gif
+	frame   data/chars/Boss/Abadede/select102.gif
+	frame   data/chars/Boss/Abadede/select100.gif
+	frame   data/chars/Boss/Abadede/select102.gif
 
 anim get
 	loop	0

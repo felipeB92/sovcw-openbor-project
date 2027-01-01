@@ -223,6 +223,9 @@ know	_Shiva_Pipe 	data/chars/Boss/Shiva/_Shiva_Pipe.txt
 load	_ShivaS 	data/chars/Boss/ShivaS/_shivaS.txt
 know	_ShivaS_Knife 	data/chars/Boss/ShivaS/_ShivaS_Knife.txt
 
+Load    Morph   data/chars/Players/Morph/Morph.txt
+know    MorphP01   data/chars/Players/Morph/MorphP01.txt
+
 load	_Biggar		data/chars/Boss/Biggar/_Biggar.txt
 
 load	_Bongo		data/chars/Boss/Bongo/_Bongo.txt
@@ -239,8 +242,6 @@ Load	_Kurt data/chars/Boss/Kurt/_Kurt.txt
 Load    _Harakiri    data/chars/Boss/HArakiri/_HaraKiri.txt
 know    _HarakiriP04 data/chars/Boss/HArakiri/_HaraKiriP04.txt
 
-Load    Morph   data/chars/Players/Morph/Morph.txt
-know    MorphP01   data/chars/Players/Morph/MorphP01.txt
 
 #Normal_player again
 
